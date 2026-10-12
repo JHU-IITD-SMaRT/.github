@@ -60,3 +60,10 @@ Research Associate, Department of Civil and Environmental Engineering, New York 
 📅 Date: September 30, 2026  
 📺 [Watch on YouTube](https://youtu.be/s-JLyfGulxc)
 
+### 🔹 Talk 5: Beyond Pairwise Graphs in Science: Hypergraph Adaptive Wavelet Operators (HALO) for Parametric PDEs
+
+Speaker: Rajat Sarkar  
+PhD Candidate, Department of Applied Mechanics, Indian Institute of Technology Delhi (IIT Delhi); Scientist, TCS Research  
+📅 Date: October 07, 2026  
+📺 [Watch on YouTube](https://youtu.be/vuJBEvW_N54?si=LsPlLrOCcDqwxMpn)
+
